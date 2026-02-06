@@ -1,0 +1,2 @@
+<td><?= $content ?></td>
+<?php
